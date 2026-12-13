@@ -7,13 +7,13 @@ Transform your kitchen chaos into organized culinary success with 108+ curated r
 <div align="center">
 
 [![Live Site](https://img.shields.io/badge/🌐_Live_Site-mechanicsofmotherhood.com-2C3E50?style=for-the-badge)](https://mechanicsofmotherhood.com)
-[![Deploy Status](https://img.shields.io/github/actions/workflow/status/markhazleton/MechanicsOfMotherhood/deploy.yml?branch=main&style=for-the-badge&label=Deploy&logo=github)](https://github.com/markhazleton/MechanicsOfMotherhood/actions/workflows/deploy.yml)
+[![Deploy Status](https://img.shields.io/github/actions/workflow/status/MakeBoldSolutions/MechanicsOfMotherhood/deploy.yml?branch=main&style=for-the-badge&label=Deploy&logo=github)](https://github.com/MakeBoldSolutions/MechanicsOfMotherhood/actions/workflows/deploy.yml)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![License](https://img.shields.io/github/license/markhazleton/MechanicsOfMotherhood?style=for-the-badge)](./LICENSE)
+[![License](https://img.shields.io/github/license/MakeBoldSolutions/MechanicsOfMotherhood?style=for-the-badge)](./LICENSE)
 
-![GitHub stars](https://img.shields.io/github/stars/markhazleton/MechanicsOfMotherhood?style=social)
-![GitHub forks](https://img.shields.io/github/forks/markhazleton/MechanicsOfMotherhood?style=social)
+![GitHub stars](https://img.shields.io/github/stars/MakeBoldSolutions/MechanicsOfMotherhood?style=social)
+![GitHub forks](https://img.shields.io/github/forks/MakeBoldSolutions/MechanicsOfMotherhood?style=social)
 
 </div>
 
@@ -67,7 +67,7 @@ Mechanics of Motherhood is a modern recipe management platform demonstrating Rea
 
 *Experience the full application with real recipe data and interactive features*
 
-**Alternative Access:** [GitHub Pages Fallback](https://markhazleton.github.io/MechanicsOfMotherhood/)
+**Alternative Access:** [GitHub Pages Fallback](https://makeboldsolutions.github.io/MechanicsOfMotherhood/)
 
 </div>
 
@@ -123,7 +123,7 @@ Visit **[mechanicsofmotherhood.com](https://mechanicsofmotherhood.com)** - No in
 
 ```bash
 # Clone the repository
-git clone https://github.com/markhazleton/MechanicsOfMotherhood.git
+git clone https://github.com/MakeBoldSolutions/MechanicsOfMotherhood.git
 cd MechanicsOfMotherhood
 
 # Install dependencies
@@ -252,7 +252,7 @@ We welcome contributions from the community! Here's how you can help:
 
 ### 🐛 **Found a Bug or Have an Idea?**
 
-**[→ Create an Issue](https://github.com/markhazleton/MechanicsOfMotherhood/issues)**
+**[→ Create an Issue](https://github.com/MakeBoldSolutions/MechanicsOfMotherhood/issues)**
 
 Please use our issue templates for:
 
@@ -289,9 +289,9 @@ Please use our issue templates for:
 
 | **Need Help?** | **Want to Discuss?** | **Found a Bug?** |
 |----------------|---------------------|------------------|
-| [📖 Documentation](https://github.com/markhazleton/MechanicsOfMotherhood/wiki) | [💬 Discussions](https://github.com/markhazleton/MechanicsOfMotherhood/discussions) | [🐛 Issues](https://github.com/markhazleton/MechanicsOfMotherhood/issues) |
+| [📖 Documentation](https://github.com/MakeBoldSolutions/MechanicsOfMotherhood/wiki) | [💬 Discussions](https://github.com/MakeBoldSolutions/MechanicsOfMotherhood/discussions) | [🐛 Issues](https://github.com/MakeBoldSolutions/MechanicsOfMotherhood/issues) |
 
-**All communication should go through the [GitHub Issues Board](https://github.com/markhazleton/MechanicsOfMotherhood/issues) for proper tracking and community visibility.**
+**All communication should go through the [GitHub Issues Board](https://github.com/MakeBoldSolutions/MechanicsOfMotherhood/issues) for proper tracking and community visibility.**
 
 </div>
 
@@ -319,7 +319,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **Built with ❤️ for working mothers everywhere**
 
-[🏠 Homepage](https://mechanicsofmotherhood.com) • [📱 Live Demo](https://mechanicsofmotherhood.com) • [📚 Documentation](https://github.com/markhazleton/MechanicsOfMotherhood/wiki) • [💬 Community](https://github.com/markhazleton/MechanicsOfMotherhood/discussions)
+[🏠 Homepage](https://mechanicsofmotherhood.com) • [📱 Live Demo](https://mechanicsofmotherhood.com) • [📚 Documentation](https://github.com/MakeBoldSolutions/MechanicsOfMotherhood/wiki) • [💬 Community](https://github.com/MakeBoldSolutions/MechanicsOfMotherhood/discussions)
 
 **Built by [Mark Hazleton](https://markhazleton.com)** — Mark Hazleton, Solutions Architect
 Part of the [Make Bold Spark](https://makeboldspark.com) portfolio · [Make Bold Solutions](https://makeboldsolutions.com)
