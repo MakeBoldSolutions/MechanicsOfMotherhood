@@ -699,7 +699,7 @@ async function main() {
     console.log('');
     console.log('💾 Saving validated data files...');
 
-    // Guard: never overwrite recipes/categories with empty arrays when the API fails.
+    // Guard: never overwrite saved data with empty results when the API fails.
     // An empty result indicates a server-side error (e.g. missing DB table), not a
     // legitimate empty dataset — keep the existing committed file instead.
     if (finalData.recipes.length > 0) {
@@ -712,8 +712,16 @@ async function main() {
     } else {
       console.warn('⚠️  API returned 0 categories — skipping categories.json overwrite to protect existing data.');
     }
-    saveDataFile('websites.json', finalData.websites);
-    saveDataFile('menu-items.json', finalData.menuItems);
+    if (finalData.websites.length > 0) {
+      saveDataFile('websites.json', finalData.websites);
+    } else {
+      console.warn('⚠️  API returned 0 websites — skipping websites.json overwrite to protect existing data.');
+    }
+    if (Object.keys(finalData.menuItems).length > 0) {
+      saveDataFile('menu-items.json', finalData.menuItems);
+    } else {
+      console.warn('⚠️  API returned 0 menu items — skipping menu-items.json overwrite to protect existing data.');
+    }
 
     // Save combined data file only when core data is present
     if (finalData.recipes.length > 0 && finalData.categories.length > 0) {
