@@ -227,4 +227,4 @@ copilot/data-quality/*.md
 !copilot/data-quality/.gitkeep
 
 # DevSpark — personal overrides (never commit)
-.documentation/*/commands/
+.devspark.work/*/commands/

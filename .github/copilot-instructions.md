@@ -52,7 +52,8 @@ Mechanics of Motherhood is a modern, responsive recipe management web applicatio
 MechanicsOfMotherhood/
 ├── .claude/                 # Claude Code slash commands
 ├── .devspark/               # DevSpark tooling (scripts, templates, commands)
-├── .documentation/          # Living project docs (constitution, specs, releases)
+├── .devspark.work/          # Active work (specs, plans, reviews, audits)
+├── .knowledge/              # Current project knowledge (constitution, guides)
 ├── .github/                 # GitHub Actions & Copilot instructions
 ├── client/                  # Frontend React application
 ├── copilot/                 # Generated documentation (put all .md files here)
