@@ -24,10 +24,21 @@ const DATA_DIR = path.join(__dirname, '..', 'client', 'src', 'data');
 async function fetchData(url, headers = {}) {
   try {
     console.log(`Fetching: ${url}`);
-    const response = await fetch(url, { headers });
+    const response = await fetch(url, {
+      headers: {
+        'Accept': 'application/json',
+        'User-Agent': 'Mozilla/5.0 (compatible; MechanicsOfMotherhoodBuild/1.0; +https://mechanicsofmotherhood.com)',
+        ...headers
+      }
+    });
     
     if (!response.ok) {
-      throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+      const diagnostics = ['server', 'content-type', 'cf-ray', 'cf-mitigated']
+        .map(name => [name, response.headers.get(name)])
+        .filter(([, value]) => value)
+        .map(([name, value]) => `${name}=${value}`)
+        .join(', ');
+      throw new Error(`HTTP ${response.status}: ${response.statusText}${diagnostics ? ` (${diagnostics})` : ''}`);
     }
     
     const data = await response.json();
